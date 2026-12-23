@@ -1,9 +1,8 @@
+import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'vite';
-import { intlayer, intlayerProxy } from 'vite-intlayer';
+import { intlayer } from 'vite-intlayer';
 
+// https://vitejs.dev/config/
 export default defineConfig({
-  plugins: [
-    intlayerProxy(), // should be placed first
-    intlayer(),
-  ],
+  plugins: [intlayer(), tailwindcss()],
 });
