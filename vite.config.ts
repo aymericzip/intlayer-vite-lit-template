@@ -6,7 +6,7 @@ import { intlayer } from 'vite-intlayer';
 export default defineConfig({
   plugins: [intlayer(), tailwindcss()],
   preview: {
-    // `vite preview` refuses the hosts it does not know
-    allowedHosts: ['.intlayer.org', '.vercel.app'],
+    // `vite preview` refuses unknown host names: any domain may serve the app
+    allowedHosts: true,
   },
 });
