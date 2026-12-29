@@ -13,26 +13,26 @@
     "db:seed": "bun db/seed.ts"
   },
   "dependencies": {
-    "@intlayer/analytics": "canary",
-    "@intlayer/core": "canary",
-    "@intlayer/db": "canary",
-    "@intlayer/i18next": "canary",
+    "@intlayer/analytics": "latest",
+    "@intlayer/core": "latest",
+    "@intlayer/db": "latest",
+    "@intlayer/i18next": "latest",
     "i18next": "27.2.16",
-    "intlayer": "canary",
+    "intlayer": "latest",
     "lit": "3.3.3",
-    "lit-intlayer": "canary",
+    "lit-intlayer": "latest",
     "shiki": "4.8.2",
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@intlayer/ai": "canary",
+    "@intlayer/ai": "latest",
     "@lit-labs/ssr": "3.3.1",
     "@tailwindcss/vite": "4.3.5",
     "@types/node": "^26",
-    "intlayer-editor": "canary",
+    "intlayer-editor": "latest",
     "tailwindcss": "4.3.5",
     "typescript": "7.1.2",
     "vite": "8.4.5",
-    "vite-intlayer": "canary"
+    "vite-intlayer": "latest"
   }
 }
